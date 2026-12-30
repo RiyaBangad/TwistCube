@@ -1,0 +1,1 @@
+export const NAMES: Record<string, string> = { smart: "Smart Solver", bfs: "Breadth-First Search", dfs: "Depth-Limited DFS", iddfs: "Iterative Deepening DFS", bibfs: "Bidirectional BFS", astar: "A* Search", idastar: "IDA*", standard: "Two-Phase Standard", improved: "Two-Phase Improved", combined: "Combined heuristic", perm: "Corner permutation", orient: "Corner orientation" };
